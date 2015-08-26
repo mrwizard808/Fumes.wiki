@@ -1,0 +1,3 @@
+Welcome to the Fumes wiki!
+
+fuck off now...
